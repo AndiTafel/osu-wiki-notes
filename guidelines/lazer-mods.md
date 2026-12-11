@@ -62,6 +62,14 @@ Dieses Dokument enthält Übersetzungen der Modbeschreibungen und Personalisieru
 
 *Kein Timing am Ende von Hold-Notes mehr.*
 
+## System
+
+### [`Touch Device (TD)`](https://osu.ppy.sh/wiki/de/Gameplay/Game_modifier/Touch_Device_%28lazer%29)
+
+#### Beschreibung
+
+*Wird beim Spielen mit einem Touchscreen automatisch angewendet.*
+
 [osu!]: https://raw.githubusercontent.com/ppy/osu-wiki/refs/heads/master/wiki/shared/mode/osu.png "osu!"
 [osu!taiko]: https://raw.githubusercontent.com/ppy/osu-wiki/refs/heads/master/wiki/shared/mode/taiko.png "osu!taiko"
 [osu!catch]: https://raw.githubusercontent.com/ppy/osu-wiki/refs/heads/master/wiki/shared/mode/catch.png "osu!catch"
