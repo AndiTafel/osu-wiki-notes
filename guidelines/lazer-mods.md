@@ -70,6 +70,12 @@ Dieses Dokument enthält Übersetzungen der Modbeschreibungen und Personalisieru
 
 *Wird beim Spielen mit einem Touchscreen automatisch angewendet.*
 
+### [`Score V2 (SV2)`](https://osu.ppy.sh/wiki/de/Gameplay/Game_modifier/Score_V2_%28lazer%29)
+
+#### Beschreibung
+
+*Score, der in einer früheren osu!-Version mit dem Punktesystem V2 erreicht wurde.*
+
 [osu!]: https://raw.githubusercontent.com/ppy/osu-wiki/refs/heads/master/wiki/shared/mode/osu.png "osu!"
 [osu!taiko]: https://raw.githubusercontent.com/ppy/osu-wiki/refs/heads/master/wiki/shared/mode/taiko.png "osu!taiko"
 [osu!catch]: https://raw.githubusercontent.com/ppy/osu-wiki/refs/heads/master/wiki/shared/mode/catch.png "osu!catch"
