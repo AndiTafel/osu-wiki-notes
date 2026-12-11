@@ -62,6 +62,14 @@ Dieses Dokument enthält Übersetzungen der Modbeschreibungen und Personalisieru
 
 *Kein Timing am Ende von Hold-Notes mehr.*
 
+## Erhöhung der Schwierigkeit
+
+### [`Hard Rock (HR)`](https://osu.ppy.sh/wiki/de/Gameplay/Game_modifier/Hard_Rock_%28lazer%29)
+
+#### Beschreibung
+
+*Alles wird ein bisschen schwieriger...*
+
 ## System
 
 ### [`Touch Device (TD)`](https://osu.ppy.sh/wiki/de/Gameplay/Game_modifier/Touch_Device_%28lazer%29)
