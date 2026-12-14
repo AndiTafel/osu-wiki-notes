@@ -81,6 +81,17 @@ Dieses Dokument enthält Übersetzungen der Modbeschreibungen und Personalisieru
 - `Also fail when missing a slider tail`: `Auch beim Verfehlen eines Sliderendes scheitern`
 - `Restart on fail`: `Beim Scheitern neustarten`
 
+### [`Perfect (PF)`](https://osu.ppy.sh/wiki/de/Gameplay/Game_modifier/Perfect_%28lazer%29)
+
+#### Beschreibung
+
+*SS oder gib auf.*
+
+#### Einstellungen
+
+- `Require perfect hits`: `Erfordere perfekte Treffer`
+- `Restart on fail`: `Beim Scheitern neustarten`
+
 ## System
 
 ### [`Touch Device (TD)`](https://osu.ppy.sh/wiki/de/Gameplay/Game_modifier/Touch_Device_%28lazer%29)
