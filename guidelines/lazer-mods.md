@@ -70,6 +70,17 @@ Dieses Dokument enthält Übersetzungen der Modbeschreibungen und Personalisieru
 
 *Alles wird ein bisschen schwieriger...*
 
+### [`Sudden Death (SD)`](https://osu.ppy.sh/wiki/de/Gameplay/Game_modifier/Sudden_Death_%28lazer%29)
+
+#### Beschreibung
+
+*Verfehle und scheitere.*
+
+#### Einstellungen
+
+- `Also fail when missing a slider tail`: `Auch beim Verfehlen eines Sliderendes scheitern`
+- `Restart on fail`: `Beim Scheitern neustarten`
+
 ## System
 
 ### [`Touch Device (TD)`](https://osu.ppy.sh/wiki/de/Gameplay/Game_modifier/Touch_Device_%28lazer%29)
